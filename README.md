@@ -1,57 +1,58 @@
 # Sochimazuru Onyeneke
 
-AI/ML researcher working at the intersection of **LLM systems, efficient inference, agentic AI, and AI/HPC performance modelling**.
+Applied AI engineer. I build AI that works in production: RAG assistants, AI agents and fast, affordable LLM inference. I also research how to make it cheaper and more reliable.
 
-MSc Computer Vision & Artificial Intelligence, Université Paris-Saclay  
-Previously AI Research Engineer Intern at imec, Leuven.
+Previously AI inference research engineer at **imec** (Leuven): I benchmarked 100+ models across 600+ GPU configurations. MSc Machine Vision & AI (Université Paris-Saclay) and MSc Data Science & AI (ECE Paris). Based in Paris, working in English and French.
 
-## Research interests
+**Portfolio, films and contact:** [sochimazuru-dev.vercel.app](https://sochimazuru-dev.vercel.app) · [LinkedIn](https://www.linkedin.com/in/sochimazuru-onyeneke-78712722b) · [Malt](https://www.malt.com/profile/onyenekesochimazurukennethjunior)
 
-- LLM inference and serving systems
-- Efficient and resource-aware AI
-- Agentic AI and trustworthy evaluation
-- AI/HPC performance and cost modelling
-- Foundation models and computer vision
-- Mechanistic interpretability
+---
 
-## Selected research
+## AI systems
 
-### LLM Serving Quality–Cost Trade-off
-Simulator-driven framework for evaluating LLM deployment configurations across performance, cost, and output quality.
+**[Lazarus](https://github.com/Sochimazuru/Lazarus)**: multimodal RAG over research papers  
+Reads text, figures, tables and equations, builds a knowledge graph and a vector index in PostgreSQL, and answers with `[DocID:Page]` citations. 90% Hit@5, 0.81 faithfulness, about $0.002 per query. Usable from AI agents over MCP.
 
-[Repository](https://github.com/Sochimazuru/LLMQualityCost) · **Private research repository from my imec work**
+**[GraphScout](https://github.com/Sochimazuru/graphscout)**: GraphRAG on a laptop  
+Turns research papers into a knowledge graph with a local LLM, then answers multi-hop questions by letting small agents walk the graph, showing the evidence path for every answer. Runs fully offline with Ollama.
 
-### Lazarus
-Evidence-grounded agentic extraction and validation of failed and negative findings from scientific literature.
+**[Local transcript analysis](https://github.com/Sochimazuru/local-llm-transcript-fit)**: private NLP, no cloud  
+Assesses course fit from student transcripts entirely offline, with summarisation and semantic embeddings, because the data is too sensitive for a cloud LLM.
 
-[Public repository](https://github.com/Sochimazuru/Lazarus-Public)
+## LLM inference and cost
 
-### Natural Language Autoencoder Reproduction
-A small-scale reproduction and diagnostic study of latent reconstruction and intervention behaviour in language models.
+**[LLM QualiCost](https://github.com/Sochimazuru/LLMQualityCost)**: self-host or pay for an API?  
+From my imec work: matches models to real self-hosted serving setups and commercial APIs, and prices both on the same workload. It caught a pricing omission that made APIs look 12–58× cheaper; for 4 of 5 models, hardware pays back in 5–19 months.
 
-[Repository](https://github.com/Sochimazuru/nla_reproduction)
+**[LLM serving inference engine](https://github.com/Sochimazuru/llm-inference-engine)**: plan deployments without a GPU cluster  
+A serving simulator with an ML surrogate model that predicts latency, throughput, utilisation and cost under different workloads.
 
-### LLM Serving Inference Engine
-A simulator and ML-based framework for exploring latency, throughput, queueing, and deployment configuration trade-offs.
+## Research
 
-[Repository](https://github.com/Sochimazuru/llm-inference-engine)
+**[Lazarus (research)](https://github.com/Sochimazuru/Lazarus-Public)**: finding the failed experiments papers bury  
+Ongoing work on extracting negative and failed findings from ML papers, with a manuscript, gold set and benchmark.
 
-### Local LLM Transcript Analysis
-A privacy-preserving local NLP pipeline using summarization and semantic embeddings for transcript analysis.
+**[Natural Language Autoencoders, reproduced](https://github.com/Sochimazuru/nla_reproduction)**: interpretability at small scale  
+A local reproduction and diagnostic study of compressing LLM activations into natural language and reconstructing them, on Qwen2.5-0.5B.
 
-[Repository](https://github.com/Sochimazuru/local-llm-transcript-fit)
+## Products
 
-## Research portfolio
+**[PHLife](https://github.com/Sochimazuru/Phlife)**: [phlife.app](https://phlife.app)  
+A multiplayer life game set in a 3D city inspired by Port Harcourt: real-time rooms, a server-authoritative economy and ledger. 500+ registered players, 32% weekly retention.
 
-For selected research summaries, manuscripts, and project write-ups, see my research portfolio.
+**[Aitherly](https://github.com/Sochimazuru/Aitherly)**: [theaitherly.com](https://www.theaitherly.com)  
+A founder workspace from idea to first customers, and Blueprint, which turns any video into its production plan: shot cuts, camera motion, colour palette and prompts for AI video models.
 
-## Education
+## Films made in code
 
-**MSc Computer Vision & Artificial Intelligence**  
-Université Paris-Saclay
+Product films, ads and brand films built with Remotion, with voiceover and sound design: for MUZAH Homes, Jelegs Real Estate and GSD-Forum. Watch them at [sochimazuru-dev.vercel.app](https://sochimazuru-dev.vercel.app/#work).
 
-**MSc Data Science & Artificial Intelligence**  
-ECE Paris
+## Earlier projects
 
-**BSc Computer Science**  
-Rivers State University
+[Structured RAG over PDFs](https://github.com/Sochimazuru/Structured-Rag-LLM) · [Digit recogniser (neural network)](https://github.com/Sochimazuru/Digit-Recognizer-NN) · [Function approximation in JAX](https://github.com/Sochimazuru/function-approximation-jax) · [Data visualisation in Python](https://github.com/Sochimazuru/Data-visualization-in-python)
+
+---
+
+**Stack:** Python · PyTorch · Hugging Face · LangChain / LangGraph · MCP · vLLM · Ollama · LiteLLM · FastAPI · PostgreSQL / pgvector · Next.js · TypeScript · Docker · AWS · Remotion
+
+Open to freelance projects and roles: **mrsochimazuru@gmail.com**
