@@ -1,5 +1,9 @@
 # Sochimazuru Onyeneke
 
+[![My self-intro film, made in code](media/self-intro.gif)](https://youtu.be/98aGMAxS6tI)
+
+<sub>My self-intro film, designed and animated in code. [Watch it with sound on YouTube](https://youtu.be/98aGMAxS6tI).</sub>
+
 Applied AI engineer. I build AI that works in production: RAG assistants, AI agents and fast, affordable LLM inference. I also research how to make it cheaper and more reliable.
 
 Previously AI inference research engineer at **imec** (Leuven): I benchmarked 100+ models across 600+ GPU configurations. MSc Machine Vision & AI (Université Paris-Saclay) and MSc Data Science & AI (ECE Paris). Based in Paris, working in English and French.
